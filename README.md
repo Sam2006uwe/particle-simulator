@@ -9,7 +9,7 @@ Please see materials on Blackboard for more details.
 To build run the command:
 
 ```bash
-/opt/pop/bin/build-wasm.sh src/main.c
+/opt/pop/bin/build-wasm.sh src/main.c src/particles.c
 ```
 
 This will generate a directory *out* with the WASM and index.html files for the 
